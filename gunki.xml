@@ -1,0 +1,149 @@
+
+<gunki>
+  <head scroll="1" part="5">
+    5. О том, как разослали в разные стороны государева войска, а также о том, как были схвачены 
+    <character xml:id="Chikaharu">Тикахару</character> и прочие.
+  </head>
+
+  <p>
+    <date>Со второго дня,</date> когда упокоился 
+    <character xml:id="Toba">Первый государь-инок,</character>
+    <character type="samurai" aff="rebels">войска мятежников стали собираться в столице. Воины заполонили дороги, так что было не протолкнуться.</character> 
+    <character aff="government">Об этом услыхали во дворце и распорядились укрепить заставы, а также в пятый день изволили призвать во дворец воинов Охранного ведомства.</character> 
+
+    <episode type="catalogue">
+      <loc type="road">На дорогу в Удзи</loc> отправили 
+      <character xml:id="Motomori">Судью из Аки Мотомори,</character> 
+      <loc type="road">на Западную дорогу Ёдодзи</loc> — 
+      <character xml:id="Suezane">Судью из Суо Суэдзанэ,</character>
+      <loc type="city_gate">в Аватагути</loc> послали 
+      <character xml:id="Koreshige">Судью из Оки Корэсигэ,</character>
+      <loc type="road">на дорогу Кукумэдзи</loc> направили 
+      <character xml:id="Sanetoshi">Судью Тайра-но Санэтоси,</character>
+      <loc type="mountain">к перевалу на горе Ооэяма</loc> должен был идти 
+      <character xml:id="Suketsune">Судья Минамото-но Сукэцунэ,</character>
+      так им было сказано.
+    </episode>
+
+    <character xml:id="Shinzei">Вступивший на путь младший советник Синдзэй</character>
+    передал им высочайшее распоряжение: «Каждую заставу хорошо охранять, а тех, кто будет идти в доспехах и с оружием, схватить и препроводить во дворец!» 
+    Все они, преклонив перед дворцом колени, выслушали приказ и удалились.
+  </p>
+
+  <p>
+    <episode type="catalogue" subtype="council">
+      Тем же вечером <character xml:id="Tadamichi">господин канцлер</character>
+      собрал высших сановников, начиная со 
+      <character xml:id="Koremichi">старшего советника из Оомия князя Корэмити,</character>
+      на совет, где они обсудили разные вопросы. Прослышали они, что появились мятежники, а потому был составлен высочайший указ схватить всех мятежников и отправить в ссылку. Лишь управляющий покоями наследного принца, 
+      <character xml:id="Muneyoshi">князь Мунэёси, что обретался в усадьбе Тоба,</character> 
+      будучи призван, на совет не пошёл, сославшись на простуду.
+    </episode>
+  </p>
+
+  <p>
+    <date>В шестой день</date> 
+    <character ref="#Motomori">Судья из Аки, Тайра-но Мотомори,</character>
+    <character type="samurai" group="warband" aff="government" master="#Motomori">с сотней воинов</character> 
+    направлявшийся перекрыть <loc type="road">дорогу в Удзи,</loc> 
+    <loc type="temple">около храма Хоссёдзи — Торжества веры,</loc>
+    встретил 
+    <character type="samurai" group="warband" aff="rebels" master="#Chikaharu">
+      человек четырнадцать или пятнадцать всадников в доспехах, а с ними человек четырнадцать-пятнадцать пеших, а всего их было около тридцати, что шли со стороны 
+      <loc province="Yamato">земли Ямато.</loc>
+    </character>
+  </p>
+
+  <p>
+    <character ref="#Motomori">Мотомори</character> спросил:
+    — Кто вы такие и куда направляетесь? По чьему распоряжению и к кому на помощь? Я — 
+    <character ref="#Motomori">Мотомори.</character> 
+    Высочайше приказано: «Перекрыть <loc type="bridge">мост в Удзи!»</loc>
+    — и я иду исполнять высочайшее повеление. 
+    Если вы шли во дворец к <character xml:id="GoShirakawa">государю</character> 
+    — присоединяйтесь ко мне. А если нет — то пропустить вас никак не могу!
+  </p>
+
+  <p>
+    <character ref="#Chikaharu">
+      — Я — житель <loc type="manor">уезда Уно</loc> <loc name="Yamato" type="province">страны Ямато</loc> Ситиро Тикахару,
+    </character>
+    по приказу <character xml:id="Yorinaga">господина Левого министра</character>
+    иду на помощь к <character xml:id="Sutoku">Новому государю-иноку!</character>
+    — последовал ответ.
+  </p>
+
+  <p>
+    <character ref="#Motomori">
+      — Я, второй сын 
+      <character xml:id="Kiyomori"><loc name="Aki" type="province">правителя земли Аки</loc> Киёмори,</character> 
+      Судья из Аки Тайра-но Мотомори,
+    </character>
+    послан <character ref="#GoShirakawa">государем</character>
+    во исполнение высочайшего повеления! Переходи ко мне, всё равно ведь не пропущу тебя!
+  </p>
+
+  <p>
+    <character ref="#Chikaharu">А Тикахару</character> сказал, крепко сжав поводья:
+  </p>
+
+  <p>
+    — А как же насчёт того, что владеющие луком и стрелами двум господам не служат? Вы о таком слышали? — насмехался 
+    <character ref="#Chikaharu">Тикахару.</character>
+  </p>
+
+  <p>
+    <episode type="catalogue" subtype="nanori" character="#Chikaharu">
+      — Я — потомок 
+      <character type="samurai" name="Yorichika" clan="Minamoto" domain="Yamato">
+        правителя <loc name="Yamato" type="province">земли Ямато,</loc> Минамото-но Ёритика,
+      </character>
+      что был младшим братом 
+      <character xml:id="Raiko">Райко, правителя <loc name="Setsu" type="province">земли Сэтцу!</loc></character>
+      Внук 
+      <character type="samurai" name="Yoriharu" clan="Minamoto" occ="чиновник Дворцового ведомства">
+        чиновника Дворцового ведомства Ёрихару,
+      </character>
+      сын 
+      <character type="samurai" name="Haruhiro" clan="Minamoto" domain="Shimosa">
+        наместника <loc name="Shimosa" type="province">земли Симоса</loc> Харухиро,
+      </character>
+      зовусь Уно-но Ситиро Тикахару, живу в 
+      <loc type="manor">уезде Уно</loc> <loc name="Yamato" type="province">земли Ямато,</loc>
+      и ни разу не уронил я воинское имя! 
+      <character clan="Minamoto">Минамото</character> двум господам не служат! Пусть ты говоришь — у тебя государев указ, — не пойду я во дворец! — сказал так и бросился на прорыв.
+    </episode>
+  </p>
+
+  <p>
+    <character ref="#Motomori">
+      Мотомори <character type="samurai" group="warband" aff="government" master="#Motomori">со своей сотней</character>
+    </character>
+    напал на 
+    <character type="samurai" group="warband" aff="rebels" master="#Chikaharu">отряд Тикахару,</character>
+    чтобы схватить их. 
+
+    <episode type="battle">
+      <character ref="#Chikaharu">Тикахару</character>
+      тут же осадил коня, выровнял с остальными удила в удила и, пригнувшись, чтобы стрелы не попадали в лицо, с криком бросился сквозь наступающую на них сотню, прорвал вражеские ряды и вырвался на другую сторону. 
+      <character ref="#Chikaharu">Тикахару</character> 
+      рубил крестом, нападал и отскакивал, рубил сверху вниз и по сторонам, неистово разбрасывал врагов и разогнал 
+      <character type="samurai" group="warband" aff="government" master="#Motomori">воинство Мотомори.</character>
+    </episode>
+  </p>
+
+  <p>
+    А попавший в тяжёлое положение 
+    <character ref="#Motomori">Судья из Аки Мотомори,</character> 
+    хоть и было ему всего девятнадцать лет, был умён не по годам — он выехал на пригорок повыше, осмотрелся кругом, на восток, запад, юг и север, и приказал:
+  </p>
+
+  <p>
+    — Никто не идёт к ним на помощь! У них — только это войско! Хватайте их!
+  </p>
+  <p>
+И вот по одному, по двое, по пятеро стали собираться его воины, разом ударили на врагов и схватили их. Не проигрывают те, кто сражается за государя, а потому удалось им пленить самого <character ref="#Chikaharu">Уно-но Ситиро</character>, а с ним и <character type="samurai" group="warband" aff="rebels" master="#Chikaharu"> шестнадцать его воинов, </character> которых доставили во <loc type="palace"> дворец </loc>
+для допроса, а потом отправили в 
+<loc name="Западная тюрьма">Западную тюрьму.</loc>
+</p>
+</gunki>
